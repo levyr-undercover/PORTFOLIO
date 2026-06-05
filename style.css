@@ -1,0 +1,237 @@
+/* Réinitialisation globale des marges */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    /* Ajoute ici ton image de fond globale si nécessaire en ligne, ou garde un fond propre */
+    background-color: #f4f7fc;
+    color: #333;
+}
+
+/* Section Accueil / Hero */
+.first {
+    display: flex;
+    background-color: #020F29;
+    color: white;
+    min-height: 600px;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 1000px;
+    width: 100%;
+    flex-wrap: wrap; /* S'adapte sur mobile */
+    justify-content: center;
+}
+
+.profile-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%; /* Fait un cercle parfait au lieu de 2000px */
+    border: 5px solid #91BAEE;
+}
+
+.hero-text {
+    text-align: left;
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    letter-spacing: 2px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.hero-text h3 {
+    font-size: 1.5rem;
+    color: #91BAEE;
+    font-weight: 400;
+}
+
+/* Titres globaux des sections */
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: white;
+}
+
+/* Section À Propos */
+.propos {
+    display: flex;
+    background-color: #020F29;
+    color: white;
+    margin: -50px auto 50px auto; /* Effet de chevauchement sur le hero */
+    padding: 30px;
+    gap: 40px;
+    align-items: center;
+    width: 90%;
+    max-width: 1000px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    flex-wrap: wrap;
+}
+
+.propos-img-container img {
+    border-radius: 10px;
+    max-width: 100%;
+    height: auto;
+}
+
+.propos-text {
+    flex: 1;
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+/* Section Compétences */
+.comp {
+    background-color: #032D54;
+    padding: 60px 20px;
+    width: 100%;
+}
+
+.skills-container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.skill-card {
+    background-color: #020F29;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.skill-card h2 {
+    font-size: 1.2rem;
+}
+
+.progress-bar {
+    background-color: #1a3a60;
+    height: 15px;
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress {
+    background-color: #91BAEE;
+    height: 100%;
+    border-radius: 10px;
+    transition: width 1s ease-in-out;
+}
+
+/* Section Réalisations */
+.rea-section {
+    padding: 60px 20px;
+    background-color: #f4f7fc;
+}
+
+.rea-section .section-title {
+    color: #020F29;
+}
+
+.rea {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background-color: #020F29;
+    color: white;
+    padding: 30px;
+    width: 100%;
+    max-width: 450px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    margin-bottom: 15px;
+    color: #91BAEE;
+}
+
+.project-card p {
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.btn-link {
+    color: #91BAEE;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-link:hover {
+    text-decoration: underline;
+}
+
+/* Section Contact / Footer */
+.con {
+    background-color: #020F29;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+
+.con h2 {
+    margin-bottom: 20px;
+    color: #91BAEE;
+}
+
+.con p {
+    margin: 10px 0;
+    font-size: 1.1rem;
+}
+
+.con a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.con a:hover {
+    color: #91BAEE;
+    text-decoration: underline;
+}
+
+/* Media Query pour Mobile */
+@media (max-width: 768px) {
+    .hero-container {
+        text-align: center;
+        flex-direction: column;
+    }
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+    .propos {
+        text-align: center;
+        justify-content: center;
+    }
+}
